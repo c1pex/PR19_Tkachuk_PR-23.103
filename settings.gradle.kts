@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PR19_Mirzakamilov_PR23103"
+rootProject.name = "PR19_Tkachuk_PR23103"
 include(":app")
  

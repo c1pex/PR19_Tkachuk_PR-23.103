@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.pr19_mirzakamilov_pr23103"
+    namespace = "com.example.pr19_tkachuk_pr23103"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.pr19_mirzakamilov_pr23103"
+        applicationId = "com.example.pr19_tkachuk_pr23103"
         minSdk = 31
         targetSdk = 36
         versionCode = 1
